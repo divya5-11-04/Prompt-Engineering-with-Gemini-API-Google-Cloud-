@@ -32,7 +32,7 @@ Prompt engineering is a critical skill when working with LLMs to ensure accurate
 ## 📁 Repository Structure
 
 Prompt-Engineering-with-Gemini-API-Google-Cloud/
-├── intro_prompt_design.ipynb # Main notebook used in Vertex AI Workbench
+├── intro_prompt_design-v2.0.0.ipynb # Main notebook used in Vertex AI Workbench
 └── README.md # You're here!
 
 
